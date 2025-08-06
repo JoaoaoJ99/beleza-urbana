@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beleza Urbana - Atelier de Corpo & Cabelo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        body { font-family: 'Poppins', sans-serif; background-color: #1a1a1a; color: #f5f5f5; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://placehold.co/1920x1080/c2a087/ffffff?text=Atelier+de+Beleza');
+            background-size: cover;
+            background-position: center;
+        }
+        .btn-primary { border: 2px solid #eab308; color: #eab308; }
+        .btn-primary:hover { background-color: #eab308; color: #1a1a1a; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header id="home" class="hero-bg h-[70vh] flex items-center justify-center text-center p-4">
+        <div>
+            <h1 class="font-serif text-5xl md:text-8xl text-white">Beleza Urbana</h1>
+            <p class="mt-4 text-xl md:text-2xl text-gray-200">Atelier de Corpo & Cabelo</p>
+            <a href="#contactos" class="mt-8 inline-block btn-primary font-bold py-3 px-10 rounded-none uppercase text-lg tracking-wider transition-all duration-300 transform hover:scale-105">
+                Marcar
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section id="servicos" class="py-16 md:py-24 bg-[#222222]">
+            <div class="max-w-5xl mx-auto px-6">
+                <h2 class="font-serif text-3xl md:text-4xl text-center text-white mb-12">Os Nossos Rituais de Beleza</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center text-white">
+                    <div>
+                        <div class="flex justify-center mb-4"><i data-feather="scissors" class="w-12 h-12 text-yellow-500"></i></div>
+                        <h3 class="text-xl font-semibold mb-2">Styling & Corte</h3>
+                        <p class="font-light">Cortes de autor e penteados que definem tendências e realçam a sua identidade.</p>
+                    </div>
+                    <div>
+                        <div class="flex justify-center mb-4"><i data-feather="pen-tool" class="w-12 h-12 text-yellow-500"></i></div>
+                        <h3 class="text-xl font-semibold mb-2">Coloração Criativa</h3>
+                        <p class="font-light">Técnicas avançadas de coloração para um resultado vibrante e personalizado.</p>
+                    </div>
+                    <div>
+                        <div class="flex justify-center mb-4"><i data-feather="smile" class="w-12 h-12 text-yellow-500"></i></div>
+                        <h3 class="text-xl font-semibold mb-2">Tratamentos de Corpo</h3>
+                        <p class="font-light">Massagens relaxantes e tratamentos estéticos para um bem-estar completo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="py-16 md:py-24">
+            <div class="max-w-7xl mx-auto px-6">
+                 <h2 class="font-serif text-3xl md:text-4xl text-center text-white mb-12">O Nosso Portfólio</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <img src="https://placehold.co/500x700/d7ccc8/000000?text=Look+1" alt="Look de cabelo" class="w-full h-full object-cover">
+                    <img src="https://placehold.co/500x700/bcaaa4/000000?text=Look+2" alt="Look de cabelo" class="w-full h-full object-cover">
+                    <img src="https://placehold.co/500x700/a1887f/000000?text=Look+3" alt="Look de cabelo" class="w-full h-full object-cover">
+                    <img src="https://placehold.co/500x700/8d6e63/000000?text=Look+4" alt="Look de cabelo" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </section>
+
+        <section id="contactos" class="py-16 md:py-24 bg-[#222222]">
+            <div class="max-w-3xl mx-auto px-6 text-center">
+                <h2 class="font-serif text-3xl md:text-4xl text-white mb-4">Visite o Nosso Atelier</h2>
+                <p class="text-lg text-gray-300 mb-8 font-light">Transforme o seu visual connosco.</p>
+                <div class="bg-[#1a1a1a] p-8 rounded-sm inline-block text-left">
+                    <p class="flex items-center mb-3"><i data-feather="map-pin" class="w-5 h-5 mr-3 text-yellow-500"></i>Avenida Gilberta Paiva 21, Santa Maria da Feira</p>
+                    <p class="flex items-center mb-3"><i data-feather="mail" class="w-5 h-5 mr-3 text-yellow-500"></i>b.u.atelier@gmail.com</p>
+                    <p class="flex items-center"><i data-feather="phone" class="w-5 h-5 mr-3 text-yellow-500"></i>+351 910 810 373</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-black text-center py-6">
+        <p class="text-gray-500 font-light">&copy; <span id="year"></span> Beleza Urbana. Criado por João Rodrigues.</p>
+    </footer>
+
+    <script>
+        feather.replace();
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
